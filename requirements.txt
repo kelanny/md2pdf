@@ -1,0 +1,5 @@
+reportlab
+pytest
+markdown-it-py
+Pillow
+Pygments
